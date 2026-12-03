@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=FF5F1A&center=true&vCenter=true&width=620&lines=Data+Pipelines+%C2%B7+Machine+Learning+%C2%B7+Agentic+AI;BSc+(Hons)+IT%2C+specialising+in+AI+%40+SLIIT;Co-Founder+%26+CTO+%40+AlchemyX+Global;Based+in+Colombo%2C+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0" alt="Data Pipelines · Machine Learning · Agentic AI" />
 
-<p><a href="https://sakithainfo.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF5F1A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/sakitha-palliyaguru-0905b12b5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="https://www.instagram.com/sakitha.pvt/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a></p>
+<p><a href="https://sakithainfo.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF5F1A?style=for-the-badge&logoColor=white" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/sakitha-palliyaguru-0905b12b5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="https://www.instagram.com/sakitha.pvt/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logoColor=white" alt="Instagram" /></a></p>
 
 </div>
 
