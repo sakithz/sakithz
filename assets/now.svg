@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Terminal: building AlchemyX Global; learning data engineering; deepening ML and deep learning; studying AI at SLIIT since June 2025.">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; font-size: 15px; }
+      .p { fill: #FF5F1A; } .c { fill: #E6EDF3; } .k { fill: #FF8A4C; font-weight: 700; } .v { fill: #E6EDF3; } .m { fill: #6E8796; }
+      .blink { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0 } }
+    </style>
+    <!-- each line is "typed" by growing its clip; whole sequence loops every 14s -->
+    <clipPath id="l1"><rect x="0" y="62" height="26" width="0"><animate attributeName="width" values="0;0;1000;1000" keyTimes="0;.02;.08;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l2"><rect x="0" y="88" height="26" width="0"><animate attributeName="width" values="0;0;1000;1000" keyTimes="0;.10;.18;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l3"><rect x="0" y="124" height="26" width="0"><animate attributeName="width" values="0;0;1000;1000" keyTimes="0;.22;.28;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l4"><rect x="0" y="150" height="26" width="0"><animate attributeName="width" values="0;0;1000;1000" keyTimes="0;.31;.40;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l5"><rect x="0" y="176" height="26" width="0"><animate attributeName="width" values="0;0;1000;1000" keyTimes="0;.42;.51;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l6"><rect x="0" y="202" height="26" width="0"><animate attributeName="width" values="0;0;1000;1000" keyTimes="0;.53;.62;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l7"><rect x="0" y="228" height="26" width="0"><animate attributeName="width" values="0;0;1000;1000" keyTimes="0;.64;.71;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l8"><rect x="0" y="254" height="30" width="0"><animate attributeName="width" values="0;0;1000;1000" keyTimes="0;.73;.74;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <!-- window -->
+  <rect x="1" y="1" width="998" height="298" rx="14" fill="#0B1418" stroke="#203A43" stroke-width="2"/>
+  <path d="M1 15 A14 14 0 0 1 15 1 H985 A14 14 0 0 1 999 15 V40 H1 Z" fill="#11222A"/>
+  <circle cx="26" cy="21" r="6" fill="#FF5F57"/>
+  <circle cx="46" cy="21" r="6" fill="#FEBC2E"/>
+  <circle cx="66" cy="21" r="6" fill="#28C840"/>
+  <text x="500" y="26" text-anchor="middle" class="mono" font-size="13" fill="#6E8796" style="font-size:13px">sakitha@alchemyx: ~/now</text>
+
+  <g class="mono">
+    <text x="28" y="80" clip-path="url(#l1)"><tspan class="p">❯</tspan><tspan class="c"> whoami</tspan></text>
+    <text x="28" y="106" clip-path="url(#l2)" class="v">Sakitha Palliyaguru <tspan class="m">— turning raw data into working intelligence</tspan></text>
+
+    <text x="28" y="142" clip-path="url(#l3)"><tspan class="p">❯</tspan><tspan class="c"> cat now.txt</tspan></text>
+    <text x="28" y="168" clip-path="url(#l4)"><tspan class="k">building  </tspan><tspan class="v"> AlchemyX Global</tspan><tspan class="m">  # retrieval, agents &amp; automation for real businesses</tspan></text>
+    <text x="28" y="194" clip-path="url(#l5)"><tspan class="k">learning  </tspan><tspan class="v"> data engineering</tspan><tspan class="m"> # ingestion → cleaning → storage → serving (Python, SQL)</tspan></text>
+    <text x="28" y="220" clip-path="url(#l6)"><tspan class="k">deepening </tspan><tspan class="v"> ML &amp; deep learning</tspan><tspan class="m"> # feature prep → leakage-aware evaluation</tspan></text>
+    <text x="28" y="246" clip-path="url(#l7)"><tspan class="k">studying  </tspan><tspan class="v"> AI @ SLIIT</tspan><tspan class="m">       # Jun 2025 – present</tspan></text>
+
+    <g clip-path="url(#l8)"><text x="28" y="276"><tspan class="p">❯</tspan><tspan class="p blink"> ▍</tspan></text></g>
+  </g>
+</svg>

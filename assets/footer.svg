@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" role="img" aria-label="Data in, intelligence out.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F2027"/>
+      <stop offset="0.5" stop-color="#2C5364"/>
+      <stop offset="1" stop-color="#FF5F1A"/>
+    </linearGradient>
+    <path id="w" d="M0 70 C 125 40, 250 100, 375 70 S 625 40, 750 70 S 875 100, 1000 70"/>
+    <style>
+      .mono { font-family: 'JetBrains Mono', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- breathing wave -->
+  <path d="M0 70 C 125 40, 250 100, 375 70 S 625 40, 750 70 S 875 100, 1000 70" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 70 C 125 40, 250 100, 375 70 S 625 40, 750 70 S 875 100, 1000 70;
+              M0 70 C 125 100, 250 40, 375 70 S 625 100, 750 70 S 875 40, 1000 70;
+              M0 70 C 125 40, 250 100, 375 70 S 625 40, 750 70 S 875 100, 1000 70"/>
+  </path>
+
+  <!-- a packet riding the wave -->
+  <circle r="5" fill="#FF5F1A">
+    <animateMotion dur="5s" repeatCount="indefinite"><mpath href="#w"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="5s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="500" y="112" text-anchor="middle" class="mono" font-size="13" fill="#6E8796" letter-spacing="3">DATA IN, INTELLIGENCE OUT.</text>
+</svg>
