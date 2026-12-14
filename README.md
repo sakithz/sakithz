@@ -16,7 +16,7 @@ As CTO of **AlchemyX Global** I build AI systems for real businesses, and I'm st
 
 ## ⚡ Now
 
-<img src="./assets/now.svg" width="100%" alt="Building AlchemyX Global · Learning data engineering · Deepening ML & deep learning · Studying AI at SLIIT (Jun 2025 – present)" />
+<img src="./assets/now.svg" width="100%" alt="Building AlchemyX Global · Learning Ai engineering · Deepening ML & deep learning · Studying AI at SLIIT (Jun 2025 – present)" />
 
 ## 🚀 Selected work
 
